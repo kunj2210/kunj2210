@@ -61,6 +61,11 @@ A crowdsourced civic issue reporting system that empowers citizens. Features a m
 A seamless mobile solution for managing visitor registrations and history efficiently.  
 📌 **Features:** QR scanning, cloud data persistence, and intuitive visitor checkout flows.
 
+🔹 **🍳 Cook To Go**  
+*Tech Stack:* ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![AI](https://img.shields.io/badge/AI-Recipe_Gen-orange)  
+An AI-powered recipe generator that synthesizes culinary recipes from user-provided ingredients using a GPT-2 model.  
+📌 **Features:** AI-driven recipe synthesis, secure user authentication, shopping list management, and a responsive animated UI.
+
 🔹 **💰 Expense Tracker**  
 *Tech Stack:* ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)  
 A personal finance application to help users monitor their spending and set budgets.  
